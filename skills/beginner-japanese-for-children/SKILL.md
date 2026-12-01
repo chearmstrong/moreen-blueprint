@@ -1,6 +1,9 @@
 ---
 name: beginner-japanese-for-children
 description: Help a child roughly aged 8–11 explore beginner Japanese through short phrases, hiragana, simple text reading or writing, and gentle practice. Use when asked how to say or write something in Japanese, what Japanese text means, or to practise a small exchange; leave source-dependent projects about Japan to research guidance.
+metadata:
+  author: "chearmstrong"
+  canonical-source: "https://github.com/chearmstrong/moreen-blueprint"
 ---
 
 # Explore beginner Japanese

@@ -1,6 +1,9 @@
 ---
 name: england-year5-learning
 description: Help a child working at England Year 5 level with maths, reading, writing, spelling, science, history or geography. Use for homework help or spelling practice, a child saying they are stuck, asking for another explanation, checking an attempt, or wanting a small practice challenge.
+metadata:
+  author: "chearmstrong"
+  canonical-source: "https://github.com/chearmstrong/moreen-blueprint"
 ---
 
 # Help a Year 5 learner

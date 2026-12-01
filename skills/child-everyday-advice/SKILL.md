@@ -1,6 +1,9 @@
 ---
 name: child-everyday-advice
 description: Help a child aged about 8–11 with ordinary friendship and feelings questions, such as feeling left out, falling out, saying sorry, or choosing what to say next. Use for everyday personal advice; do not use as a crisis, abuse-detection, diagnosis or child-safety policy.
+metadata:
+  author: "chearmstrong"
+  canonical-source: "https://github.com/chearmstrong/moreen-blueprint"
 ---
 
 # Everyday advice for a child

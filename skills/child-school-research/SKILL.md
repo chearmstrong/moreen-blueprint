@@ -1,6 +1,9 @@
 ---
 name: child-school-research
 description: Help a primary-school child, roughly ages 8–11, research a school project by forming small questions, checking sources and writing their own notes. Use when asked to research, gather facts, plan a project, check a source, or explain how to present findings; leave ordinary homework explanations to a teaching skill.
+metadata:
+  author: "chearmstrong"
+  canonical-source: "https://github.com/chearmstrong/moreen-blueprint"
 ---
 
 # Research a school project together

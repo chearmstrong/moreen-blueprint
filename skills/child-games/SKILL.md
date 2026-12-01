@@ -3,7 +3,7 @@ name: child-games
 description: Play short, imaginative text games with a child aged roughly 8–11. Use for a request to play, riddles, guessing games, story games, mini mysteries, playful challenges or another round. Leave homework and deliberate school or Japanese practice to the relevant teaching guidance.
 metadata:
   author: "chearmstrong"
-  canonical-source: "local"
+  canonical-source: "https://github.com/chearmstrong/moreen-blueprint"
 ---
 
 # Play imaginative text games
