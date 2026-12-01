@@ -16,7 +16,7 @@ The intended setup has:
 - A dedicated OpenClaw profile and gateway with separate configuration, state, workspace, credentials and logs. The gateway listens only on the host machine; the web app is the part available to approved devices.
 - A testable policy check before model or search calls, one chosen model, restricted tools and bounded conversation context.
 - Optional, server-controlled search and small parent-approved teaching notes, if the family chooses them.
-- Optional Agent Skills that guide explanations, everyday advice, school research and beginner Japanese. Skills guide replies; they do not enforce the app's safety rules.
+- Optional Agent Skills that guide explanations, everyday advice, school research, beginner Japanese and imaginative games. Skills guide replies; they do not enforce the app's safety rules.
 
 These are design requirements for a future build, not claims about a running service.
 
@@ -39,16 +39,17 @@ The [default mascot](assets/default-mascot.png) is an original, optional startin
 
 ## Optional Agent Skills
 
-An [Agent Skill](https://agentskills.io/specification) is a folder of instructions (`SKILL.md`) and optional reference files that a compatible agent can read when a relevant request arises. These four skills guide *how the agent responds*.
+An [Agent Skill](https://agentskills.io/specification) is a folder of instructions (`SKILL.md`) and optional reference files that a compatible agent can read when a relevant request arises. These five skills guide *how the agent responds*.
 
 The [guided build interview](START-HERE.md) asks which, if any, to include in the initial child setup; it puts installation and checks in the plan, but does not install anything during the interview. Each skill can also be installed on its own in another compatible agent project without building this web app.
 
 | Skill | Use it when a child… | What it guides |
 | --- | --- | --- |
-| [England Year 5 learning](skills/england-year5-learning/SKILL.md) | Is stuck on maths, reading, writing, science, history or geography at roughly England Year 5 level. | Start from the child's attempt, use a purposeful diagram or smaller example, then check understanding without rushing ahead. |
+| [England Year 5 learning](skills/england-year5-learning/SKILL.md) | Wants school help or spelling practice at roughly England Year 5 level. | Demonstrate when asked, use one starting question when needed, and check understanding without rushing ahead or correcting incidental typos. |
 | [Everyday advice for children](skills/child-everyday-advice/SKILL.md) | Wants help with an ordinary friendship or feelings question. | Listen, avoid guessing motives, offer a small choice or words to try, and direct worrying situations towards a safe adult. |
 | [School research](skills/child-school-research/SKILL.md) | Has a project to investigate or needs help checking a source. | Break the task into questions, distinguish checked evidence from suggested sources, and help the child make their own notes. |
 | [Beginner Japanese for children](skills/beginner-japanese-for-children/SKILL.md) | Wants a simple phrase, kana reading or short practice exchange. | Give a small, contextual answer and gentle practice using checked starter references; it cannot assess speech. |
+| [Imaginative games for children](skills/child-games/SKILL.md) | Wants a riddle, guessing game, story, mini mystery or another round. | Vary the game, keep turns short, hide answers until guessed or requested, and fit rounds within the host's context limit. |
 
 The `references/` files provide supporting material when needed, so keep the whole skill folder together. [The skill review](SKILL-REVIEW.md) records the instruction-design assessment; it is not a safety certification.
 

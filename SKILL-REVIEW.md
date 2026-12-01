@@ -2,9 +2,17 @@
 
 **Audience:** The repository maintainer and parents considering these optional skills.
 
-**Decision:** The four local copies pass the skill-judge **instruction-design** threshold for A. The repository has an MIT licence. An A grade does not establish that a child-facing deployment is safe.
+**Decision:** Retain the five optional skills with separately enforced host boundaries. The current games and teaching updates have structural checks and editorial review; they do not have an aggregate readiness grade. The older scores below apply to the original four snapshots, not the updated teaching skill or new games skill. No score establishes that a child-facing deployment is safe.
 
-## Method and result
+## Games and teaching update: 1 December 2026
+
+- **Games:** `child-games` offers seven kinds of text play, short turns, consistent clues, no answer-spoiling decoration, role swaps and natural stopping. Its ten-question default leaves room for setup and a final guess. Context limits belong to the host; the skill does not assume a particular app or promise continuity after a reset.
+- **Year 5 learning:** A request to be shown a method gets a worked example. A child who is stuck without a useful attempt gets one starting question, followed by a demonstration if they cannot attempt it. Explicit spelling help is separate from incidental typos. Rounding guidance favours ordered comparisons over misleading diagram spacing.
+- **Other skills:** Advice, research and Japanese were compared with the prototype versions. Their standalone boundaries and source guidance already cover the relevant behaviour; they remain unchanged.
+
+The five packages passed local YAML, naming and relative-link checks, and the skills CLI discovered all five. The changed files were checked for private paths and prototype-specific identifiers. The related prototype variants were exercised with synthetic gateway conversations, including a complete short guessing round and both teaching paths. Those results do not establish identical behaviour for these exported packages or other runtimes. No fresh standalone model evaluation or child-device acceptance test was performed for this update.
+
+## Earlier instruction-design review: 7 October 2026
 
 I read every `SKILL.md` and its references and applied the eight-dimension rubric in the local `skill-judge` skill. The earlier prototype-specific files scored B when assessed for standalone use because they assumed a particular private app, child age and search tool. The copies in this repository were revised and rescored. These scores are a documented review judgement, not an automated safety test.
 
@@ -28,7 +36,7 @@ The short bodies use a navigation pattern: a decision table or rule chooses the 
 
 All four skills have a directory name matching their frontmatter `name`, a concrete `description` with use cases, short bodies and explicit reference-loading triggers. They contain no scripts, model-specific commands or `allowed-tools` metadata. They guide responses but grant no capability.
 
-## Source and publication checks
+## Earlier source and publication checks: 7 October 2026
 
 The copies link to Department for Education curricula, the Education Endowment Foundation, Childline, NSPCC, Japan Foundation and other named sources. I reopened the main official references and replaced a UK Safer Internet Centre link that did not load with a working article. National Geographic Kids and Natural History Museum links now use their current landing pages. BBC Bitesize returned HTTP 200 and a page heading of “BBC Bitesize” on 7 October 2026. These notes paraphrase sources; the linked third-party pages and artwork are not bundled.
 
